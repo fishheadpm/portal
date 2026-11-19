@@ -8,6 +8,238 @@
   },
   "rounds": [
     {
+      "id": "round15",
+      "name": "第15回",
+      "shuffle": true,
+      "questions": [
+        {
+          "id": "r15q001",
+          "question": "～を探査する、探検する",
+          "answer": "explore ~"
+        },
+        {
+          "id": "r15q002",
+          "question": "激しく降る、（～を）注ぐ",
+          "answer": "pour"
+        },
+        {
+          "id": "r15q003",
+          "question": "～を呼び起こす",
+          "answer": "evoke ~"
+        },
+        {
+          "id": "r15q004",
+          "question": "イメージ、像、印象",
+          "answer": "image"
+        },
+        {
+          "id": "r15q005",
+          "question": "気取った、手の込んだ",
+          "answer": "fancy"
+        },
+        {
+          "id": "r15q006",
+          "question": "基本的に",
+          "answer": "basically"
+        },
+        {
+          "id": "r15q007",
+          "question": "鮮やかな、鮮明な",
+          "answer": "vivid"
+        },
+        {
+          "id": "r15q008",
+          "question": "幅広い～【4語】",
+          "answer": "a wide range of ~"
+        },
+        {
+          "id": "r15q009",
+          "question": "味、風味",
+          "answer": "flavor"
+        },
+        {
+          "id": "r15q010",
+          "question": "頭に浮かぶ【3語】",
+          "answer": "come to mind"
+        },
+        {
+          "id": "r15q011",
+          "question": "BにAを加える",
+          "answer": "add A to B"
+        },
+        {
+          "id": "r15q012",
+          "question": "（不思議に）思う",
+          "answer": "wonder"
+        },
+        {
+          "id": "r15q013",
+          "question": "～で有名な",
+          "answer": "be famous for ~"
+        },
+        {
+          "id": "r15q014",
+          "question": "～に出くわす",
+          "answer": "come across ~"
+        },
+        {
+          "id": "r15q015",
+          "question": "～を含む",
+          "answer": "include ~"
+        },
+        {
+          "id": "r15q016",
+          "question": "つながり、関係",
+          "answer": "connection"
+        },
+        {
+          "id": "r15q017",
+          "question": "境界",
+          "answer": "boundary"
+        },
+        {
+          "id": "r15q018",
+          "question": "まれな、珍しい",
+          "answer": "rare"
+        },
+        {
+          "id": "r15q019",
+          "question": "～に訴える【2語】",
+          "answer": "appeal to~"
+        },
+        {
+          "id": "r15q020",
+          "question": "かなり、まったく(q-)",
+          "answer": "quite"
+        },
+        {
+          "id": "r15q021",
+          "question": "～の場合【4語】",
+          "answer": "in the case of~"
+        },
+        {
+          "id": "r15q022",
+          "question": "実際は、つまり【2語】",
+          "answer": "in fact"
+        },
+        {
+          "id": "r15q023",
+          "question": "最初は、初めは【2語】",
+          "answer": "at first"
+        },
+        {
+          "id": "r15q024",
+          "question": "～に慣れる【3語】",
+          "answer": "get used to~"
+        },
+        {
+          "id": "r15q025",
+          "question": "試してみる、やってみる【4語】",
+          "answer": "give it a try"
+        },
+        {
+          "id": "r15q026",
+          "question": "～を描写する",
+          "answer": "describe ~"
+        },
+        {
+          "id": "r15q027",
+          "question": "やり方、方法(m-)",
+          "answer": "manner"
+        },
+        {
+          "id": "r15q028",
+          "question": "一方で【4語】",
+          "answer": "on the other hand"
+        },
+        {
+          "id": "r15q029",
+          "question": "さまざまな～【3語】",
+          "answer": "a variety of~"
+        },
+        {
+          "id": "r15q030",
+          "question": "笑う(動詞)-笑い(名詞)",
+          "answer": "laugh - laughter"
+        },
+        {
+          "id": "r15q031",
+          "question": "独特の、唯一の",
+          "answer": "unique"
+        },
+        {
+          "id": "r15q032",
+          "question": "競争的な、競争のある",
+          "answer": "competitive"
+        },
+        {
+          "id": "r15q033",
+          "question": "情熱、夢中",
+          "answer": "passion"
+        },
+        {
+          "id": "r15q034",
+          "question": "並はずれた、異常な",
+          "answer": "extraordinary"
+        },
+        {
+          "id": "r15q035",
+          "question": "業績、達成",
+          "answer": "achievement"
+        },
+        {
+          "id": "r15q036",
+          "question": "身体の、肉体の",
+          "answer": "physical"
+        },
+        {
+          "id": "r15q037",
+          "question": "検査、健康診断",
+          "answer": "checkup"
+        },
+        {
+          "id": "r15q038",
+          "question": "入院して【2語】",
+          "answer": "be hospitalized"
+        },
+        {
+          "id": "r15q039",
+          "question": "売り出し中の、のぼりつつある",
+          "answer": "rising"
+        },
+        {
+          "id": "r15q040",
+          "question": "～しようとする、するところである【3語】",
+          "answer": "be about to V"
+        },
+        {
+          "id": "r15q041",
+          "question": "すぐに【2語】",
+          "answer": "right away"
+        },
+        {
+          "id": "r15q042",
+          "question": "強さ、体力",
+          "answer": "strength"
+        },
+        {
+          "id": "r15q043",
+          "question": "奮闘する、努力する、もがく",
+          "answer": "struggle"
+        },
+        {
+          "id": "r15q044",
+          "question": "疲れさせる、骨の折れる－疲れた、あきた",
+          "answer": "tiring - tired"
+        },
+        {
+          "id": "r15q045",
+          "question": "スタッフ、職員",
+          "answer": "staff"
+        }
+      ]
+    },
+    {
       "id": "round14",
       "name": "第14回",
       "shuffle": true,
